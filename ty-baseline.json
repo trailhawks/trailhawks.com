@@ -1,0 +1,341 @@
+{
+  "version": 0,
+  "files": {
+    "config/staff_views.py": [
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 31,
+        "endColumn": 47,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 21,
+        "endColumn": 37,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 26,
+        "endColumn": 42,
+        "lineCount": 1
+      }
+    ],
+    "config/urls.py": [
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 27,
+        "endColumn": 36,
+        "lineCount": 1
+      }
+    ],
+    "conftest.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 13,
+        "lineCount": 1
+      }
+    ],
+    "core/management/commands/sync_from_api.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 5,
+        "endColumn": 28,
+        "lineCount": 1
+      }
+    ],
+    "locations/migrations/0001_initial.py": [
+      {
+        "rule": "no-matching-overload",
+        "startColumn": 25,
+        "endColumn": 81,
+        "lineCount": 1
+      }
+    ],
+    "locations/models.py": [
+      {
+        "rule": "no-matching-overload",
+        "startColumn": 11,
+        "endColumn": 67,
+        "lineCount": 1
+      }
+    ],
+    "members/models.py": [
+      {
+        "rule": "missing-attribute",
+        "startColumn": 4,
+        "endColumn": 18,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-attribute",
+        "startColumn": 26,
+        "endColumn": 47,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-attribute",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      }
+    ],
+    "members/templatetags/members_tags.py": [
+      {
+        "rule": "missing-attribute",
+        "startColumn": 11,
+        "endColumn": 31,
+        "lineCount": 1
+      }
+    ],
+    "members/views.py": [
+      {
+        "rule": "incompatible-method-override",
+        "startColumn": 8,
+        "endColumn": 30,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 20,
+        "endColumn": 41,
+        "lineCount": 1
+      }
+    ],
+    "news/models.py": [
+      {
+        "rule": "missing-attribute",
+        "startColumn": 15,
+        "endColumn": 43,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-attribute",
+        "startColumn": 15,
+        "endColumn": 39,
+        "lineCount": 1
+      }
+    ],
+    "photos/management/commands/sync_flickr.py": [
+      {
+        "rule": "missing-module-member",
+        "startColumn": 40,
+        "endColumn": 53,
+        "lineCount": 1
+      },
+      {
+        "rule": "import-not-found",
+        "startColumn": 5,
+        "endColumn": 16,
+        "lineCount": 1
+      }
+    ],
+    "photos/management/commands/sync_flickr_all.py": [
+      {
+        "rule": "missing-module-member",
+        "startColumn": 40,
+        "endColumn": 53,
+        "lineCount": 1
+      },
+      {
+        "rule": "import-not-found",
+        "startColumn": 5,
+        "endColumn": 16,
+        "lineCount": 1
+      }
+    ],
+    "photos/templatetags/photo_tags.py": [
+      {
+        "rule": "missing-attribute",
+        "startColumn": 25,
+        "endColumn": 42,
+        "lineCount": 1
+      }
+    ],
+    "races/management/commands/copy_race.py": [
+      {
+        "rule": "missing-attribute",
+        "startColumn": 1,
+        "endColumn": 12,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-assignment",
+        "startColumn": 17,
+        "endColumn": 21,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-assignment",
+        "startColumn": 17,
+        "endColumn": 21,
+        "lineCount": 1
+      }
+    ],
+    "races/management/commands/do_scrape.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 5,
+        "endColumn": 32,
+        "lineCount": 1
+      }
+    ],
+    "races/management/commands/import_2023.py": [
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 25,
+        "endColumn": 47,
+        "lineCount": 1
+      }
+    ],
+    "races/management/commands/import_runsignup_results.py": [
+      {
+        "rule": "missing-attribute",
+        "startColumn": 38,
+        "endColumn": 50,
+        "lineCount": 1
+      }
+    ],
+    "races/management/commands/import_ultrasignup_results.py": [
+      {
+        "rule": "missing-attribute",
+        "startColumn": 38,
+        "endColumn": 50,
+        "lineCount": 1
+      }
+    ],
+    "races/management/commands/race_agent.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 5,
+        "endColumn": 28,
+        "lineCount": 1
+      }
+    ],
+    "races/models.py": [
+      {
+        "rule": "missing-attribute",
+        "startColumn": 15,
+        "endColumn": 30,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-attribute",
+        "startColumn": 15,
+        "endColumn": 30,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-attribute",
+        "startColumn": 19,
+        "endColumn": 34,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-attribute",
+        "startColumn": 16,
+        "endColumn": 30,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 28,
+        "endColumn": 48,
+        "lineCount": 1
+      }
+    ],
+    "races/views.py": [
+      {
+        "rule": "missing-attribute",
+        "startColumn": 70,
+        "endColumn": 79,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-attribute",
+        "startColumn": 82,
+        "endColumn": 101,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 20,
+        "endColumn": 41,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-attribute",
+        "startColumn": 70,
+        "endColumn": 81,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-attribute",
+        "startColumn": 49,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 20,
+        "endColumn": 41,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-attribute",
+        "startColumn": 15,
+        "endColumn": 27,
+        "lineCount": 1
+      }
+    ],
+    "sitemaps/default.py": [
+      {
+        "rule": "lost-keyword-for-regular-parameter",
+        "startColumn": 8,
+        "endColumn": 28,
+        "lineCount": 1
+      }
+    ],
+    "sitemaps/races.py": [
+      {
+        "rule": "lost-keyword-for-regular-parameter",
+        "startColumn": 8,
+        "endColumn": 28,
+        "lineCount": 1
+      }
+    ],
+    "tests/test_admin_smoke.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 13,
+        "lineCount": 1
+      }
+    ],
+    "tests/test_ai_model_check.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 13,
+        "lineCount": 1
+      }
+    ],
+    "tests/test_health.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 13,
+        "lineCount": 1
+      }
+    ],
+    "tests/test_staff_views.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 13,
+        "lineCount": 1
+      }
+    ]
+  }
+}
