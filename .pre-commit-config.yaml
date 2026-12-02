@@ -52,6 +52,13 @@ repos:
       - id: ruff
         args: [--fix, --exit-non-zero-on-fix]
       - id: ruff-format
+  - repo: https://github.com/astral-sh/ty-pre-commit
+    rev: v1.0.0
+    hooks:
+      - id: ty
+        # Without a pin uv picks the newest Python, which psycopg2-binary has no wheel for.
+        # --isolated keeps the hook from touching uv.lock / .venv.
+        args: [--isolated, --python, "3.13"]
   - repo: https://github.com/docker-compose-linter/pre-commit-dclint
     rev: v3.1.0
     hooks:
