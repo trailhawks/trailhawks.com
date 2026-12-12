@@ -180,6 +180,12 @@ CSRF_TRUSTED_ORIGINS = env.list("CSRF_TRUSTED_ORIGINS", default=list())
 
 ADMIN_URL = env("ADMIN_URL", default="admin/")
 
+# Django's default (/accounts/profile/) doesn't exist here.
+LOGIN_REDIRECT_URL = "/"
+
+# Redirect signed-in users who re-submit a login form (e.g. 1Password autofill + Enter).
+CSRF_FAILURE_VIEW = "config.views.csrf_failure"
+
 # Client-side Google Maps key (used on the race detail map). Set per environment
 # via the GOOGLE_MAPS_API_KEY env var (managed in Coolify). Restrict the key by
 # HTTP referrer in the Google Cloud console. When unset, the map is simply not
