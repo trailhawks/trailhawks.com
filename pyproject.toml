@@ -1,5 +1,6 @@
 [dependency-groups]
 dev = [
+  "django-types>=0.24.0",
   "model-bakery>=1.23.3"
 ]
 
@@ -154,3 +155,6 @@ max-complexity = 10
 "config/settings_tailwind.py" = ["F403", "F405"]
 "config/settings_trailhawks.py" = ["F403", "F405"]
 "manage.py" = ["E402"]
+
+[tool.ty]
+baseline = "ty-baseline.json"
