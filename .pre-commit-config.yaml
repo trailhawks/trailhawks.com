@@ -58,7 +58,7 @@ repos:
       - id: ty
         # Without a pin uv picks the newest Python, which psycopg2-binary has no wheel for.
         # --isolated keeps the hook from touching uv.lock / .venv.
-        args: [--isolated, --python, "3.13"]
+        args: [--isolated, --python, "3.14"]
   - repo: https://github.com/docker-compose-linter/pre-commit-dclint
     rev: v3.1.0
     hooks:
