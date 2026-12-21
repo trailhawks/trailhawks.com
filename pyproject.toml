@@ -62,7 +62,7 @@ dependencies = [
 description = "Lawrence Trail Hawks website"
 name = "trailhawks"
 requires-python = ">=3.14"
-version = "2026.12.2"
+version = "2026.12.3"
 
 [project.optional-dependencies]
 dev = [
@@ -76,7 +76,7 @@ dev = [
 [tool.bumpver]
 commit = true
 commit_message = ":bookmark: bump version {old_version} -> {new_version}"
-current_version = "2026.12.2"
+current_version = "2026.12.3"
 push = false
 tag = true
 version_pattern = "YYYY.MM.INC1"
